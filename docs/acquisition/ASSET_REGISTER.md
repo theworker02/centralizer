@@ -8,7 +8,7 @@ Classification legend: `OWNED` (asserted original work) · `THIRD_PARTY_PERMISSI
 |-------|----------------|-------|
 | Git repository | OWNED / REQUIRES_LEGAL_REVIEW | Hosted at https://github.com/theworker02/centralizer; copyright chain see IP_AUDIT |
 | Original source / docs authored for this project | OWNED / REQUIRES_LEGAL_REVIEW | Subject to contributor/AI issues |
-| Root LICENSE / NOTICE | OWNED (text) | Current terms proprietary |
+| Root LICENSE / NOTICE | OWNED (text) | Current software terms: MIT |
 | Historical open-source grants already given | PUBLIC/THIRD-PARTY (grants) | Cannot be clawed back by LICENSE change alone |
 | Dependencies | See DEPENDENCY_AUDIT | Go: gopkg.in/yaml.v3 (MIT+Apache). Website: React/Vite MIT; typescript Apache-2.0; caniuse-lite CC-BY-4.0.… |
 | Third-party content | See THIRD_PARTY_NOTICES | No copyleft in direct Go deps. Brand package under root LICENSE. Protocol is project-defined.… |

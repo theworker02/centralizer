@@ -17,7 +17,7 @@
   <a href="https://pkg.go.dev/github.com/theworker02/centralizer"><img src="https://pkg.go.dev/badge/github.com/theworker02/centralizer.svg" alt="Go Reference"></a>
   <a href="https://goreportcard.com/report/github.com/theworker02/centralizer"><img src="https://goreportcard.com/badge/github.com/theworker02/centralizer" alt="Go Report Card"></a>
   <a href="https://github.com/theworker02/centralizer/security/code-scanning"><img src="https://github.com/theworker02/centralizer/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary%20(source--available)-blue.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
   <a href="https://github.com/theworker02/centralizer/releases"><img src="https://img.shields.io/github/v/release/theworker02/centralizer?include_prereleases" alt="Latest Release"></a>
   <a href="https://theworker02.github.io/centralizer/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-c9844a" alt="Docs"></a>
   <a href="PRIVACY.md"><img src="https://img.shields.io/badge/privacy-local%20only-informational" alt="Privacy"></a>
@@ -51,7 +51,7 @@ go get github.com/theworker02/centralizer@latest
 ```
 
 Docs site: [theworker02.github.io/centralizer](https://theworker02.github.io/centralizer/).
-License: [Proprietary source-available](LICENSE) — see [LICENSE_TRANSITION_NOTICE.md](LICENSE_TRANSITION_NOTICE.md). Privacy: [PRIVACY.md](PRIVACY.md).
+License: [MIT](LICENSE) — see [LICENSE_TRANSITION_NOTICE.md](LICENSE_TRANSITION_NOTICE.md). Privacy: [PRIVACY.md](PRIVACY.md).
 
 ## Contents
 
@@ -1018,7 +1018,7 @@ Pull requests target `main`. Support channels: [SUPPORT.md](SUPPORT.md).
 
 ## License
 
-**Source-available proprietary** — evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ## Roadmap
